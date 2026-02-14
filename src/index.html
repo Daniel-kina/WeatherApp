@@ -1,11 +1,55 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Wireframe</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="spacer"></div>
+
+      <form action="" novalidate class="searchbar">
+        <input type="text" placeholder="Search City..." required id="search" />
+        <button type="submit">🔍</button>
+        <span class="error-message"></span>
+      </form>
+
+      <div class="unit-toggle-wrapper">
+        <button id="change-unit-btn">
+          <span class="active">D</span>
+          <span class="divider">|</span>
+          <span>F</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <div class="weather-container">
+        <div class="tabs">
+          <button class="active" id="today">Today</button>
+          <button id="3-days">3-Days</button>
+          <button id="5-days">1 Week</button>
+        </div>
+
+        <div class="current-weather">
+          <h1 class="city-name">City</h1>
+          <div class="temp">70°</div>
+          <div class="icon-wrapper">
+            <div class="sun-drawing">☀️</div>
+          </div>
+        </div>
+
+        <div class="hourly-forecast">12:00 ...... 18:00</div>
+      </div>
+    </main>
+  </body>
 </html>

@@ -1,0 +1,30 @@
+/* TEMP BUTTON */
+/* 1. Basic Button Style */
+#change-unit-btn {
+  background: white;
+  border: 2px solid #333;
+  border-radius: 8px;
+  padding: 5px 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex; /* Keeps spans in a row */
+  gap: 5px; /* Spacing between D | F */
+}
+
+/* 2. Default State (Inactive) */
+#change-unit-btn span {
+  color: #ccc; /* Light grey */
+  font-weight: normal;
+  transition: color 0.2s ease; /* Smooth fade */
+}
+
+/* 3. The Divider (Always Black) */
+#change-unit-btn .divider {
+  color: #333;
+}
+
+/* 4. The Active State (Selected) */
+#change-unit-btn span.active {
+  color: #333; /* Dark black */
+  font-weight: bold;
+}
